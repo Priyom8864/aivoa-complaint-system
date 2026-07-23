@@ -1,0 +1,28 @@
+From: procurement@meridianpharma.com
+Subject: Quality Complaint - Discoloration in Metformin HCl API Batch
+
+Hello Quality Team,
+
+I am writing on behalf of Meridian Pharma Distributors to report an issue with a recent
+shipment. We received Batch MET-2026-0417 of Metformin Hydrochloride (Strength: 500mg,
+API grade) on June 3rd, 2026. The manufacturing date on the drum label reads 2026-01-15
+and the expiry date is 2027-01-14.
+
+During incoming QC inspection, our lab technician observed a distinct yellow-brown
+discoloration in approximately 40 kg of the material out of a 200 kg drum. The material
+should be white to off-white crystalline powder per the CoA specification, but this batch
+shows visible color deviation and a slightly acrid odor not typical of prior batches from
+this supplier.
+
+We have quarantined the affected quantity and have not released it for further FDF
+manufacturing. No adverse events have been reported since the material never reached
+end-product manufacturing. However, given this is an API intended for oral solid dosage
+manufacturing, we are treating this as a significant quality event and would like a
+formal investigation and root cause analysis.
+
+Please advise on next steps and whether a replacement shipment can be expedited.
+
+Regards,
+Ananya Reddy
+Quality Assurance, Meridian Pharma Distributors
+Complaint logged via email on 2026-06-04

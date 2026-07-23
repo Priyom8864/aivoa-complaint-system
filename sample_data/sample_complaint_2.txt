@@ -1,0 +1,11 @@
+Complaint received via Customer Portal
+Date: 2026-07-10
+
+Customer: Sandeep Kulkarni, Kulkarni Retail Pharmacy
+
+Message:
+"We received 2 boxes (out of a case of 50 boxes) of Amoxicillin Trihydrate 250mg FDF,
+Batch AMX-2026-1102, with torn outer carton flaps. The blister packs inside appear intact
+and sealed, and there is no visible damage to the strips themselves. No health complaints
+from patients. Just flagging so the batch record shows a packaging handling issue,
+possibly during transit. Manufacturing date printed as 2026-03-01, expiry 2028-02-28."
